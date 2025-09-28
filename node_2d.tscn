@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dnopijgh2qskr"]
+
+[sub_resource type="TileSet" id="TileSet_y32ns"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_y32ns")
+format = 2
